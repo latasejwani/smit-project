@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistan Travel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Heebo:wght@400;600&display=swap"
+    rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <!-- navbar -->
+  <div class="navbar-container">
+    <div class="first">
+      <div class="logo"><img src="assets/download (1).png" alt="Pakistan Travel Logo"></div>
+      <ul>
+        <li><a class="active" href="#home">Home</a></li>
+        <li>
+          <a href="#destinations">Destinations</a>
+        </li>
+        <li> <a href="#tours">Tours</a>
+        </li>
+        <li>
+          <a href="#explore">Explore</a>
+        </li>
+        <li>
+          <a href="#contact">Contact</a>
+        </li>
+      </ul>
+      <i class="ri-menu-3-line"></i>
+    </div>
+    <div class="second">
+      <i class="ri-close-large-line"></i>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li> <a href="#destinations">Destinations</a>
+        </li>
+        <li> <a href="#tours">Tours</a>
+        </li>
+        <li>
+          <a href="#explore">Explore</a>
+        </li>
+        <li>
+          <a href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero container" id="home">
+    <div class="hero1">
+      <h1 class="hero-title">Discover Pakistan</h1>
+      <p class="hero-text">Embark on a journey through majestic mountains, rich culture, and timeless history.</p>
+      <button class="btn btn-primary" onclick="location.href='#destinations'">Plan Your Trip</button>
+    </div>
+    <div class="border-anim">
+      <img src="assets/mainpak.jpg" alt="Pakistan Scenery">
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations" class="container">
+    <center>
+      <h2>Top Destinations</h2>
+    </center>
+    <div class="destination-list">
+      <div class="destination-card">
+        <div class="card-banner"><img src="assets/islama.avif" alt="Islamabad"></div>
+        <div class="card-content">
+          <h3>Islamabad</h3>
+        </div>
+      </div>
+      <div class="destination-card">
+        <div class="card-banner"><img src="assets/laharo-best.jpg" alt="Lahore"></div>
+        <div class="card-content">
+          <h3>Lahore</h3>
+        </div>
+      </div>
+      <div class="destination-card">
+        <div class="card-banner"><img src="assets/k2best.jpg" alt="K2 Mountain"></div>
+        <div class="card-content">
+          <h3>K2 Mountain</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tours Swiper -->
+  <section id="tours" class="container">
+    <center>
+      <h2>Popular Tours</h2>
+    </center>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="assets/hunzabest.jpg" alt="Hunza Valley">
+          <div class="card-content">
+            <h3>Hunza Valley</h3>
+          </div>
+        </div>
+        <div class="swiper-slide"><img src="assets/skardubest.jpg" alt="Skardu">
+          <div class="card-content">
+            <h3>Skardu</h3>
+          </div>
+        </div>
+        <div class="swiper-slide"><img src="assets/karachibest.jpg" alt="Karachi">
+          <div class="card-content">
+            <h3>Karachi</h3>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Custom Slider -->
+  <section id="explore" class="container">
+    <center>
+      <h2>Explore More</h2>
+    </center>
+    <div class="slider">
+      <div class="slides">
+        <div class="slide"><img src="assets/lahore-best2.jpg" alt="Lahore Fort"></div>
+        <div class="slide"><img src="assets/fm.jpg" alt="Faisal Mosque"></div>
+        <div class="slide"><img src="assets/pk.jpg" alt="Makli"></div>
+      </div>
+      <button class="slider-btn prev">&#10094;</button>
+      <button class="slider-btn next">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMsg"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">© 2©25 Pakistan Travel. Made with ❤</footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+  <script src="script.js">
+
+  </script>
+</body>
+
+</html>
